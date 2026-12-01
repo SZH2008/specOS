@@ -23,4 +23,3 @@ Devlog 3: Making the Task Matrix
   Upon debugging for this, I realized that everytime I refreshed the operating system all my tasks decided to vanish. I had to learn 
   how to use localStorage in JavaScript and used JSON.stringify() so that a task could be saved in the browser itself as a text string. 
   I then used JSON.parse() so that when the page is loaded back up, it shows the tasks as they were before.
-  
